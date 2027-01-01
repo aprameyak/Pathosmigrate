@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Pathos",
   "version": "2.0.0",
-  "description": "Real-time emotion recognition using AI - No backend required!",
+  "description": "Real-time emotion recognition using AI",
   "permissions": [
     "activeTab",
     "scripting",

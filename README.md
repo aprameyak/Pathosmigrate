@@ -89,7 +89,6 @@ Known limitations:
 - Because `enforce_detection=False`, a frame with no detected face can still return one result covering the whole image.
 - Box positions use the screenshot's pixel coordinates directly. They do not account for device pixel ratio or the backend's resizing, so boxes can be misaligned on high-DPI screens or large windows.
 - The result cache is keyed on a hash of the first 1000 characters of the base64 frame, so very similar frames can return a cached result.
-- The `description` in `frontend/manifest.json` says "No backend required", which is out of date. The extension needs the backend.
 
 Images are decoded in memory and the backend does not write them to disk.
 
