@@ -4,7 +4,6 @@ from deepface import DeepFace
 import cv2
 import numpy as np
 from base64 import b64decode
-import os
 import logging
 import threading
 
